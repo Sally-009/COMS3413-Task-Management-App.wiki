@@ -17,11 +17,13 @@ parameter2 ... this is optional. default is set to 000.
 const ComponentName = ({parameter1, parameter2...}) => {
 
 return (
-// Include only what you need
+// code for component here
+
 /* 
-For example, you do not include <View> or <SafeAreaView>
-It is only used once in a page.
+Include only what you need.
+For example, you do not include <View> or <SafeAreaView> unless it comes with its style like button.
 */
+
 );
 };
 
