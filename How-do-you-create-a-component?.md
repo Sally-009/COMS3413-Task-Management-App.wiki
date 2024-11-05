@@ -1,7 +1,7 @@
 I usually start by writing code directly in the main app screen for easy access. Once done, I transfer it to the component file. (Sally)
 
-1. 1. Create a new file `component-name.js` and store it under `components` folder.
-1. 2. A template for the component below:
+1. Create a new file `component-name.js` and store it under `components` folder.
+1. A template for the component below:
 
 ``` javascript
 import React from 'react';
