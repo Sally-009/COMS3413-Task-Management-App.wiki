@@ -14,7 +14,7 @@ parameter1 ... this is required.
 parameter2 ... this is optional. default is set to 000.
 */
 
-const ComponentName = ({parameter1, parameter2...}) => {
+const ComponentName = ({parameter1, parameter2 = 000, ...}) => {
 
 return (
 // code for component here
@@ -31,11 +31,6 @@ For example, you do not include <View> or <SafeAreaView> unless it comes with it
 const styles = StyleSheet.create({
 // style for this component
 });
-
-// Set default value for optional parameters
-ComponentName.defaultProps = {
-  parameter2: 000,
-};
 
 // Export
 export default ComponentName;
