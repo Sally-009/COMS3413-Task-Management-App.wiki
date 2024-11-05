@@ -25,6 +25,11 @@ It is only used once in a page.
 );
 };
 
+// Set default value for optional parameters
+ComponentName.defaultProps = {
+  parameter2: 000,
+};
+
 // Export
 export default ComponentName;
 ```
