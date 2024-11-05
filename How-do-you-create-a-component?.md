@@ -25,6 +25,11 @@ It is only used once in a page.
 );
 };
 
+// Styles
+const styles = StyleSheet.create({
+// style for this component
+});
+
 // Set default value for optional parameters
 ComponentName.defaultProps = {
   parameter2: 000,
