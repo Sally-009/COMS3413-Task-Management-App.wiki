@@ -1,1 +1,1 @@
-Welcome to the COMS3413-Task-Management-App wiki!
+This is a home page of Wiki.
