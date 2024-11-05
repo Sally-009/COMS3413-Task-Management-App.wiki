@@ -1,4 +1,4 @@
-I usually start by writing code directly in the main app screen for easy access. Once done, I transfer it to the component file. (Sally)
+I usually start by writing code directly in the main app screen (such as index.tsx) for easy access. Once done, I transfer it to the component file. (Sally)
 
 1. Create a new file `component-name.js` and store it under `components` folder.
 1. A template for the component below:
