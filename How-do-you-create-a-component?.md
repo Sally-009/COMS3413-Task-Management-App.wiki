@@ -7,6 +7,13 @@ I usually start by writing code directly in the main app screen for easy access.
 import React from 'react';
 // import libraries used in this component
 
+/*
+It's best to write a description of the component here.
+For example:
+parameter1 ... this is required.
+parameter2 ... this is optional. default is set to 000.
+*/
+
 const ComponentName = ({parameter1, parameter2...}) => {
 
 return (
