@@ -6,13 +6,14 @@ git clone https://github.com/Sally-009/COMS3413-Task-Management-App
 ```
 open the project with VS code
 ```bash
+cd COMS3413-Task-Management-App
 code .
 ```
 ### For frontend
 Commands are executed in the terminal(Command Prompt) **in VS code**.
 1. Install npm dependencies (libraries and tools used in the project)
 ```bash
-cd COMS3413-Task-Management-App/frontend
+cd frontend
 npm install
 ```
 2. Launch and see if it works correctly
@@ -24,7 +25,7 @@ expo start
 Commands are executed in the terminal(Command Prompt) **in VS code**.
 1. Install npm dependencies (libraries and tools used in the project)
 ```bash
-cd COMS3413-Task-Management-App/backend
+cd backend
 npm install
 ```
 2. Launch and see if it works correctly
