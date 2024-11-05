@@ -20,6 +20,10 @@ npm install
 ```bash
 expo start
 ```
+OR
+```bash
+npx expo start
+```
 
 ### For backend
 Commands are executed in the terminal(Command Prompt) **in VS code**.
