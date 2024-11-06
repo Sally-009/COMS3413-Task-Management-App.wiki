@@ -1,3 +1,5 @@
+> Every time you pull, do not forget `npm install`
+
 ### Clone this repository
 Commands are executed in the **Command Prompt**.
 ```bash
